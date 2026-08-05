@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app version="6.0" xmlns="https://jakarta.ee/xml/ns/jakartaee" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="https://jakarta.ee/xml/ns/jakartaee https://jakarta.ee/xml/ns/jakartaee/web-app_6_0.xsd">
+    <servlet>
+        <servlet-name>PacienteServlet</servlet-name>
+        <servlet-class>controller.PacienteServlet</servlet-class>
+    </servlet>
+    <servlet>
+        <servlet-name>MedicoServlet</servlet-name>
+        <servlet-class>controller.MedicoServlet</servlet-class>
+    </servlet>
+    <servlet>
+        <servlet-name>ConsultaServlet</servlet-name>
+        <servlet-class>controller.ConsultaServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>PacienteServlet</servlet-name>
+        <url-pattern>/PacienteServlet</url-pattern>
+    </servlet-mapping>
+    <servlet-mapping>
+        <servlet-name>MedicoServlet</servlet-name>
+        <url-pattern>/MedicoServlet</url-pattern>
+    </servlet-mapping>
+    <servlet-mapping>
+        <servlet-name>ConsultaServlet</servlet-name>
+        <url-pattern>/ConsultaServlet</url-pattern>
+    </servlet-mapping>
+</web-app>

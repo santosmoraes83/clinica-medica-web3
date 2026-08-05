@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project-private xmlns="http://www.netbeans.org/ns/project-private/1">
+    <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
+    <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
+        <group>
+            <file>file:/C:/Users/santo/OneDrive/Documentos/NetBeansProjects/ClinicaMedica/src/java/model/Consulta.java</file>
+            <file>file:/C:/Users/santo/OneDrive/Documentos/NetBeansProjects/ClinicaMedica/src/java/model/Medico.java</file>
+            <file>file:/C:/Users/santo/OneDrive/Documentos/NetBeansProjects/ClinicaMedica/src/java/controller/ConsultaServlet.java</file>
+            <file>file:/C:/Users/santo/OneDrive/Documentos/NetBeansProjects/ClinicaMedica/src/java/controller/PacienteServlet.java</file>
+            <file>file:/C:/Users/santo/OneDrive/Documentos/NetBeansProjects/ClinicaMedica/src/java/dao/PacienteDAO.java</file>
+            <file>file:/C:/Users/santo/OneDrive/Documentos/NetBeansProjects/ClinicaMedica/src/java/dao/ConsultaDAO.java</file>
+        </group>
+    </open-files>
+</project-private>
